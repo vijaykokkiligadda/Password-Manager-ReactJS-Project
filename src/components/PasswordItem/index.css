@@ -1,0 +1,113 @@
+.listItem {
+  display: flex;
+  border: 1px solid #94a3b8;
+  padding: 20px;
+  width: 350px;
+  border-radius: 10px;
+  margin-right: 20px;
+  margin-bottom: 20px;
+}
+.userpass {
+  display: flex;
+  flex-direction: column;
+}
+.del-btn {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  margin-top: 0px;
+}
+.char {
+  background-color: green;
+  color: white;
+  height: 70px;
+  width: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 40px;
+  margin-right: 14px;
+  margin-top: 5px;
+}
+.delete-icon {
+  height: 40px;
+  margin-top: 0px;
+  margin-right: 0px;
+}
+.domainName {
+  margin: 0px;
+  color: #ffffff;
+  font-family: roboto;
+  font-size: 18px;
+  font-weight: bold;
+}
+.userName {
+  margin: 0px;
+  color: #ffffff;
+  font-family: roboto;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+.password {
+  margin: 0px;
+  color: #ffffff;
+  font-family: roboto;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+.userpass {
+  margin-right: 70px;
+}
+.starsImage {
+  width: 100px;
+  height: 20px;
+  object-fit: contain;
+  margin-top: 10px;
+}
+.bgColor1 {
+  background-color: #94a3b8;
+  color: white;
+}
+
+.bgColor2 {
+  background-color: #b6c3ca;
+  color: black;
+}
+
+.bgColor3 {
+  background-color: #7683cb;
+  color: white;
+}
+
+.bgColor4 {
+  background-color: #f59e0b;
+  color: black;
+}
+
+.bgColor5 {
+  background-color: #10b981;
+  color: white;
+}
+
+.bgColor6 {
+  background-color: #f97316;
+  color: black;
+}
+
+.bgColor7 {
+  background-color: #14b8a6;
+  color: white;
+}
+
+.bgColor8 {
+  background-color: #b91c1c;
+  color: white;
+}
+
+.bgColor9 {
+  background-color: #ffffff;
+  color: black;
+}
+

@@ -1,0 +1,149 @@
+.bg-con {
+  background-color: #9ba9eb;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 20px;
+}
+.image {
+  height: 70px;
+}
+.passwordCreation-con {
+  background-color: #5763a5;
+  width: 90%;
+  margin: 10px;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+.passwords {
+  background-color: #454f84;
+  padding: 10px;
+  width: 50%;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.appPass-head {
+  color: #ffffff;
+  font-family: roboto;
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 14px;
+}
+.inputBox-con-1 {
+  display: flex;
+  background-color: #ffffff;
+  border-radius: 5px;
+  height: 50px;
+  margin-bottom: 20px;
+}
+.wesiteLogos {
+  height: 30px;
+  margin: 10px;
+}
+.inputBox {
+  border: none;
+  outline: none;
+  margin: 0px;
+  font-size: 18px;
+}
+hr {
+  margin: 0px;
+  margin-right: 10px;
+}
+.btn {
+  background-color: #0b69ff;
+  border: 0px;
+  border-radius: 5px;
+  color: #ffffff;
+  height: 40px;
+  width: 70px;
+  font-family: roboto;
+  font-size: 18px;
+  align-self: flex-end;
+  margin-bottom: 14px;
+}
+.passMan-logo {
+  height: 350px;
+}
+.passwordsDisplay-con {
+  background-color: #5763a5;
+  width: 90%;
+  margin: 10px;
+  border-radius: 10px;
+  padding: 20px;
+  overflow: auto;
+  margin-bottom: 40px;
+}
+.passwordlenSearch {
+  display: flex;
+  justify-content: space-between;
+}
+.inputBox-con-2 {
+  display: flex;
+  background-color: #ffffff;
+  border-radius: 5px;
+  height: 40px;
+  margin-top: 12px;
+  margin-right: 10px;
+}
+.yourPass-head {
+  font-family: roboto;
+  font-size: 24px;
+  color: #ffffff;
+  margin-top: 12px;
+}
+.search-icon {
+  margin: 10px;
+  margin-right: 10px;
+}
+.count {
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  background-color: transparent;
+  margin-left: 10px;
+  font-size: 18px;
+  padding: 5px;
+}
+.line {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.checkBox-con {
+  display: flex;
+  justify-content: flex-end;
+}
+.checkBox {
+  transform: scale(1.5);
+  margin-top: 10px;
+}
+.label {
+  font-family: roboto;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  margin-left: 6px;
+  margin-right: 10px;
+  margin-top: 10px;
+}
+.un-list {
+  list-style-type: none;
+  margin-right: 10px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.space {
+  margin: 40px;
+  color: transparent;
+}
+.len-image {
+  height: 300px;
+}
+.mava {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
